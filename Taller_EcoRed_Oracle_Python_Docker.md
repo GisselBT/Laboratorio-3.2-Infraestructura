@@ -215,6 +215,7 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 ## Fase 4. Ejecutar y probar desde VS Code
 
 ### Paso 4.1. Instalar las dependencias
+<img width="1035" height="616" alt="image" src="https://github.com/user-attachments/assets/27d8f40b-860b-45e0-827e-ef7c7027e054" />
 
 ```powershell
 py -3.12 -m venv .venv
@@ -222,6 +223,7 @@ py -3.12 -m venv .venv
 ```
 
 ### Paso 4.2. Ejecutar el backend
+
 
 ```powershell
 .\.venv\Scripts\python.exe app.py
