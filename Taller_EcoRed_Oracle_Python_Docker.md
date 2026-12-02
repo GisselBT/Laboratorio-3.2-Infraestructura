@@ -196,6 +196,7 @@ ecored-oracle/
 En la instancia de OCI, selecciona **Database connection**. En **TLS authentication**, selecciona **TLS** (no Mutual TLS). Copia la cadena completa del servicio `ecored_low` (o el servicio LOW mostrado por OCI), sin el nombre del alias ni el signo igual que lo separa del descriptor. Debe ser el descriptor que empieza por `(description=`. No necesitas descargar un wallet.
 
 ### Paso 3.2. Crear el archivo de variables de entorno
+<img width="1917" height="352" alt="image" src="https://github.com/user-attachments/assets/34582951-7336-4592-95cd-ef6a317539b7" />
 
 ```powershell
 Copy-Item .env.example .env
