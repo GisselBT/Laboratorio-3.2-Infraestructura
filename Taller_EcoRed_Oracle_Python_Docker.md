@@ -171,7 +171,8 @@ code .
 ```
 
 ### Paso 2.2. Identificar los archivos
-<img width="637" height="423" alt="image" src="https://github.com/user-attachments/assets/d211648b-159b-4758-ae8f-830d07bd0d10" />
+<img width="628" height="150" alt="image" src="https://github.com/user-attachments/assets/059c241b-4679-48ca-bc85-9ee45a49175b" />
+
 
 ```text
 ecored-oracle/
