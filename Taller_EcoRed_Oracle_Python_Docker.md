@@ -252,6 +252,7 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 Pulsa **Guardar empresa**.
 
 ### Paso 4.4. Registrar un material
+<img width="1127" height="608" alt="image" src="https://github.com/user-attachments/assets/8dc48a96-f6c9-4ee6-806e-3feafda16567" />
 
 En Materiales registra:
 
@@ -266,6 +267,7 @@ En Materiales registra:
 Pulsa **Guardar publicación**.
 
 ### Paso 4.5. Verificar la información en Oracle
+<img width="1252" height="277" alt="image" src="https://github.com/user-attachments/assets/e046f7e4-bac4-40c2-882e-09de8d90956e" />
 
 En Database Actions, ingresa con ECORED y ejecuta:
 
