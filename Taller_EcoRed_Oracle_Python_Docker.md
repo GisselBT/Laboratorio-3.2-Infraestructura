@@ -276,8 +276,10 @@ En Database Actions, ingresa con ECORED y ejecuta:
 SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
+<img width="1917" height="411" alt="image" src="https://github.com/user-attachments/assets/0693226e-26b8-498c-913d-980822bb74f3" />
 
 Comprueba la relación entre ambas tablas:
+<img width="1420" height="531" alt="image" src="https://github.com/user-attachments/assets/0fa96c71-a23a-4d89-9987-70a3032ff29e" />
 
 ```sql
 SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
@@ -307,6 +309,7 @@ CMD ["python", "app.py"]
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
 
 ### Paso 5.2. Construir la imagen
+<img width="1252" height="532" alt="image" src="https://github.com/user-attachments/assets/6ce08358-17a5-44d1-a19c-3a8faca04326" />
 
 Abre Docker Desktop y ejecuta en la terminal:
 
@@ -318,6 +321,7 @@ docker images
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
 ### Paso 5.3. Ejecutar el contenedor
+<img width="1656" height="55" alt="image" src="https://github.com/user-attachments/assets/5dda76ee-4422-47f6-81c1-1ba6cfea27c7" />
 
 ```powershell
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
@@ -326,10 +330,14 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
 ### Paso 5.4. Probar la aplicación
+<img width="995" height="540" alt="image" src="https://github.com/user-attachments/assets/e03e7bf2-acfa-436f-8ea9-e873267a9015" />
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
 
 ### Paso 5.5. Comprobar la persistencia de los datos
+<img width="1083" height="526" alt="image" src="https://github.com/user-attachments/assets/0c7f4d4c-87e9-491b-b751-9daf35104343" />
+<img width="1891" height="51" alt="image" src="https://github.com/user-attachments/assets/f8d09e9c-c774-4024-88be-29c5ae56a0ec" />
+
 
 ```powershell
 docker stop ecored-container
